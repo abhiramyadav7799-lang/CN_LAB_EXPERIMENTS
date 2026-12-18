@@ -1,0 +1,154 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2401:4900:cbdb:c783:60b3:28f4:a1c4:2601
+   Temporary IPv6 Address. . . . . . : 2401:4900:cbdb:c783:14e6:eba4:e60b:3edc
+   Link-local IPv6 Address . . . . . : fe80::ef3c:cfa4:9e9a:5bee%14
+   IPv4 Address. . . . . . . . . . . : 10.127.193.32
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::500d:9fff:fe7d:91f7%14
+                                       10.127.193.207
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-1RFOKHH
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 3E-0A-F3-E9-79-85
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 32-0A-F3-E9-79-85
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 3C-0A-F3-E9-79-85
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:cbdb:c783:60b3:28f4:a1c4:2601(Preferred)
+   Temporary IPv6 Address. . . . . . : 2401:4900:cbdb:c783:14e6:eba4:e60b:3edc(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::ef3c:cfa4:9e9a:5bee%14(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.127.193.32(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 10:18:37
+   Lease Expires . . . . . . . . . . : 18 December 2026 11:18:36
+   Default Gateway . . . . . . . . . : fe80::500d:9fff:fe7d:91f7%14
+                                       10.127.193.207
+   DHCP Server . . . . . . . . . . . : 10.127.193.207
+   DHCPv6 IAID . . . . . . . . . . . : 104598259
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-CC-02-49-0C-37-96-6B-C3-D2
+   DNS Servers . . . . . . . . . . . : 10.127.193.207
+                                       2401:4900:cbdb:c783::e9
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=48ms TTL=114
+Reply from 8.8.8.8: bytes=32 time=48ms TTL=114
+Reply from 8.8.8.8: bytes=32 time=61ms TTL=114
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=114
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 48ms, Maximum = 61ms, Average = 53ms
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>nslookup google.com
+Server:  UnKnown
+Address:  10.127.193.207
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:82f::200e
+          142.251.43.142
+
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>tracert google.com
+
+Tracing route to google.com [2404:6800:4007:82f::200e]
+over a maximum of 30 hops:
+
+  1     3 ms     3 ms     2 ms  2401:4900:cbdb:c783::e9
+  2     *        *        *     Request timed out.
+  3    32 ms    37 ms    39 ms  2401:4900:0:fda::1
+  4    28 ms    36 ms    37 ms  2401:4900:0:6f4::3
+  5    39 ms    41 ms    39 ms  2401:4900:0:6f4::1
+  6     *        *        *     Request timed out.
+  7    50 ms    34 ms    18 ms  2404:a800:3a00:201::b5
+  8    28 ms    38 ms    47 ms  2404:a800::92
+  9    42 ms    31 ms    38 ms  2001:4860:1:1::d2e
+ 10    37 ms    55 ms    39 ms  2001:4860:0:1::a075
+ 11    40 ms    31 ms    44 ms  2001:4860:0:1::564d
+ 12    48 ms    43 ms    36 ms  pnmaaa-be-in-x0e.1e100.net [2404:6800:4007:82f::200e]
+
+Trace complete.
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>getmac
+
+Physical Address    Transport Name                                          
+=================== ==========================================================
+3C-0A-F3-E9-79-85   \Device\Tcpip_{AA383CFB-7B5C-4498-98CF-1258DC9379A8}    
+
+C:\Users\Abhiram\OneDrive\Desktop\CN LAB>
